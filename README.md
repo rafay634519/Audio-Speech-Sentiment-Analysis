@@ -280,8 +280,8 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Author
 
-**Daniel A. G. Manzato**  
-Email: dmanzato@gmail.com
+**ABDUL RAFAY**  
+Email: rafaymemon125@gmail.com
 
 ---
 
